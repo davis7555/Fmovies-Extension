@@ -2,7 +2,7 @@
 
 ## OVERVIEW
 
-This extension is used to store movies and tv shows that are watched by the user. Only movies and tv shows watched on [https://www.fmovies.llc](https://www.fmovies.llc) will appear on the extension popup.
+This extension is used to keep movies and tv shows that have been watched by the user. Only movies and tv shows watched on [https://www.fmovies.llc](https://www.fmovies.llc) will appear on the extension popup.
 
 ## RUNNING EXTENSION
 
