@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "FMovies",
+    "version": "1.0",
+    "description": "Add features to FMovies",
+    "permissions": [
+        "storage",
+        "scripting",
+        "unlimitedStorage"
+    ],
+    "content_scripts": [
+        {
+            "matches": ["https://fmovies.llc/*"],
+            "js": ["content-scripts.js"]
+        }
+    ],
+    "action": {
+        "default_icon": "movie.png",
+        "default_popup": "popup.html"
+    }
+}

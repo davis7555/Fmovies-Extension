@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fmovies</title>
+    <style type="text/css">
+        body {
+            width: 400px;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            margin: 0 auth;
+            padding: 10px;
+        }
+        div.buttons {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+    button.movies,
+    button.shows {
+        flex: 1 1 0;
+        padding: 8px 0;
+        font-size: 16px;
+        min-width: 0;
+    }
+    .hide{
+        display: none;
+        border-color: white;
+    }
+    </style>
+</head>
+<body>
+    <div class="buttons">
+        <button class="movies">View Movies</button>
+        <button class="shows">View Tv Shows</button>
+    </div>
+    <h3>List Of Everything</h3>
+    <button class="movie hide"></button>
+    <button class="show hide"></button>
+    <div class="add"></div>
+        <h4 class="preview">Select the View Movie button or the View Show button</h4>
+    <script src="popup.js"></script>
+</body>
+</html>
